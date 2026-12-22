@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <h1>BMW</h1>
+  <body>
+      <p>BMW (Bayerische Motoren Werke AG) is a Munich-based German automaker founded in 1916 that started with aircraft engines before expanding into motorcycles and luxury cars. Known for sporty handling, kidney grilles, and the blue-and-white Bavarian roundel, the group now spans BMW, MINI, Rolls-Royce, and BMW Motorrad—producing about 2.46 million cars and 202,563 motorcycles in 2025 while pushing deeper into hybrids, EVs, and its Neue Klasse lineup. For deeper reading, see BMW on Wikipedia or the BMW Group history overview./p>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkb_b1koXBKQ1NAPi_5zKJkGaEF4-YtWGlf5Fe6VBx3w&s=10" width="300" height="200"
+      <h1 id="main heading">name list!</h1>
+      <input id="user-input"type="text"placeholder="Enter your name">
+      <button id="button" onclick="change()">click</button>
+      <ol id="namelist" type="A"></ol>
+      <script src="script.js"></script>
+  </body>
+</html>
+<table border="1">
+<tr>
+    <th>Name</th>
+    <th>Model</th>
+    <th>Price</th>
+</tr>
+<tr>
+    <td>BMW</td>
+    <td>X1</td>
+    <td>50 Lakhs</td>
+</tr>
+</table>
+
